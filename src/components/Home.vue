@@ -23,6 +23,32 @@
       </div>
     </div>
   </section>
+
+  <div class="features-container">
+    <div class="feature-item">
+      <div class="icon">🚚</div>
+      <h3>FAST DELIVERY</h3>
+      <p>2 or 3 day for every Province</p>
+    </div>
+
+    <div class="feature-item">
+      <div class="icon">🆓</div>
+      <h3>FREE</h3>
+      <p>Some of post card note books....</p>
+    </div>
+
+    <div class="feature-item">
+      <div class="icon">🛡️</div>
+      <h3>BEST QUALITY</h3>
+      <p>Good meaning and Best quality Paper</p>
+    </div>
+
+    <div class="feature-item">
+      <div class="icon">❤️</div>
+      <h3>HAVE SOME CHARITY EVENT</h3>
+      <p>កម្មវិធីសប្បុរស</p>
+    </div>
+  </div>
 </template>
 
 <script setup>
